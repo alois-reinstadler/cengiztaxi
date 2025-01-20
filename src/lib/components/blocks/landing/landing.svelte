@@ -10,7 +10,7 @@
 		fetchpriority="high"
 	/>
 	<div class="absolute inset-0 flex flex-col items-center justify-center bg-black/80">
-		<div class="max-w-3xl px-4 py-6">
+		<div class="max-w-3xl px-4 py-24">
 			<h1 class="text-5xl font-bold text-white sm:text-6xl">
 				Schneller & zuverlässiger <span class="whitespace-nowrap text-yellow-400">Taxi Service</span
 				>

@@ -3,7 +3,7 @@
 </script>
 
 <section class="">
-	<div class="container mx-auto px-5 py-24">
+	<div class="container mx-auto px-4 py-24">
 		<div class="mb-20 text-center">
 			<h1 class="title-font mb-4 text-3xl font-medium sm:text-4xl">Unsere Leistungen</h1>
 			<p class="mx-auto text-lg leading-relaxed text-muted-foreground lg:w-3/4 xl:w-2/4">

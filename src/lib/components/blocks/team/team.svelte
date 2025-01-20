@@ -4,7 +4,7 @@
 </script>
 
 <section class="">
-	<div class="container mx-auto flex flex-col px-5 py-24">
+	<div class="container mx-auto flex flex-col px-4 py-24">
 		<div class="mx-auto lg:w-4/6">
 			<div class="h-64 overflow-hidden rounded-lg">
 				<img
