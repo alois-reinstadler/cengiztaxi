@@ -17,7 +17,7 @@
 		<div class="-mx-4 -mb-10 -mt-4 flex flex-wrap space-y-6 sm:-m-4 md:space-y-0">
 			<div class="flex flex-col items-center p-4 text-center md:w-1/3">
 				<div
-					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100 text-yellow-400"
+					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-50 text-yellow-400"
 				>
 					<Car class="h-10 w-10" />
 				</div>
@@ -31,7 +31,7 @@
 			</div>
 			<div class="flex flex-col items-center p-4 text-center md:w-1/3">
 				<div
-					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100 text-yellow-400"
+					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-50 text-yellow-400"
 				>
 					<Ambulance class="h-10 w-10" />
 				</div>
@@ -45,7 +45,7 @@
 			</div>
 			<div class="flex flex-col items-center p-4 text-center md:w-1/3">
 				<div
-					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100 text-yellow-400"
+					class="mb-5 inline-flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-yellow-50 text-yellow-400"
 				>
 					<Plane class="h-10 w-10" />
 				</div>

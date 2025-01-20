@@ -1,6 +1,6 @@
 <script lang="ts">
 	import CengizAvatar from '$lib/img/cengiz-avatar.jpeg';
-	import CengizBanner from '$lib/img/cengiz-banner.jpg';
+	import CengizBanner from '$lib/img/cengiz-transformed.jpeg';
 </script>
 
 <section class="">
@@ -9,7 +9,7 @@
 			<div class="h-64 overflow-hidden rounded-lg">
 				<img
 					alt="Cengiz Akyol mit seinem Fuhrpark"
-					class="h-full w-full object-cover object-center brightness-50"
+					class="h-full w-full object-cover object-center brightness-75"
 					src={CengizBanner}
 					style="--size: 80px"
 				/>
@@ -17,30 +17,14 @@
 			<div class="mt-10 flex flex-col sm:flex-row">
 				<div class="text-center sm:w-1/3 sm:py-8 sm:pr-8">
 					<div
-						class="inline-flex h-20 w-20 items-center justify-center rounded-full bg-gray-200 text-gray-400"
+						class="inline-flex h-24 w-24 items-center justify-center overflow-hidden rounded-full bg-gray-200 text-gray-400"
 					>
-						<img
-							src={CengizAvatar}
-							alt="Cengiz Akyol Portrait"
-							class="size-full rounded-full object-cover"
-						/>
-						<svg
-							fill="none"
-							stroke="currentColor"
-							stroke-linecap="round"
-							stroke-linejoin="round"
-							stroke-width="2"
-							class="h-10 w-10"
-							viewBox="0 0 24 24"
-						>
-							<path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path>
-							<circle cx="12" cy="7" r="4"></circle>
-						</svg>
+						<img src={CengizAvatar} alt="Cengiz Akyol Portrait" class="size-full object-cover" />
 					</div>
 					<div class="flex flex-col items-center justify-center text-center">
 						<h2 class="title-font mt-4 text-lg font-medium">Cengiz Akyol</h2>
 						<div class="mb-4 mt-2 h-1 w-12 rounded bg-yellow-400"></div>
-						<p class="text-base text-muted-foreground">
+						<p class="text-lg text-muted-foreground">
 							Cengiz ist seit über 20 Jahren als erfahrener Taxifahrer in Telfs, Tirol, tätig und
 							kennt die Region wie kein anderer.
 						</p>

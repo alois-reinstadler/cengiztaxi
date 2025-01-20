@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { BorderShine } from '$lib/components/ui/border-shine';
 	import { Button } from '$lib/components/ui/button';
 	import { site, icons } from '$lib/config';
 </script>

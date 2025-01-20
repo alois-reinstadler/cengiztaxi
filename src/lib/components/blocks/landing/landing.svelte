@@ -15,11 +15,11 @@
 				Schneller & zuverlässiger <span class="whitespace-nowrap text-yellow-400">Taxi Service</span
 				>
 			</h1>
-			<p class="mt-6 text-lg leading-relaxed text-white/80">
+			<p class="mt-6 text-xl leading-relaxed text-white/80">
 				Unser engagiertes Team von erfahrenen Fahrern steht bereit, um dich sicher und bequem zu
 				deinem Ziel zu bringen, sei es eine kurze Fahrt durch die Stadt oder ein Transfer zum
 				Flughafen. Wir legen größten Wert auf Kundenzufriedenheit und Qualität und setzen alles
-				daran, deine Erwartungen zu übertreffen.
+				daran, deine Erwartungen zu übertreffen..
 			</p>
 		</div>
 	</div>
