@@ -1,9 +1,32 @@
 <script lang="ts">
-	import type { ComponentType } from 'svelte';
-	import Moon from 'lucide-svelte/icons/moon';
-	import { Button } from '$lib/components/ui/button/index.js';
 	import * as Card from '$lib/components/ui/card/index.js';
 	import { site, icons } from '$lib/config';
+
+	let mapStyle = $state('filter: grayscale(1) contrast(1.2) opacity(0.4);');
+
+	const onMouseEnter = () => {
+		mapStyle = 'filter: grayscale(0) contrast(1) opacity(1);';
+	};
+
+	const onMouseLeave = () => {
+		mapStyle = 'filter: grayscale(1) contrast(1.2) opacity(0.4);';
+	};
+
+	let cardRef: HTMLElement | null = null;
+
+	$effect(() => {
+		if (cardRef) {
+			cardRef.addEventListener('mouseenter', onMouseEnter);
+			cardRef.addEventListener('mouseleave', onMouseLeave);
+		}
+
+		return () => {
+			if (cardRef) {
+				cardRef.removeEventListener('mouseenter', onMouseEnter);
+				cardRef.removeEventListener('mouseleave', onMouseLeave);
+			}
+		};
+	});
 </script>
 
 <section class="relative">
@@ -13,7 +36,8 @@
 			width="100%"
 			height="100%"
 			frameborder="0"
-			style="border:0;filter: grayscale(1) contrast(1.2) opacity(0.4);"
+			class="border-0 transition-all duration-300"
+			style={mapStyle}
 			marginheight="0"
 			marginwidth="0"
 			title="map"
@@ -24,6 +48,7 @@
 	</div>
 	<div class="container mx-auto flex px-5 py-24">
 		<Card.Root
+			bind:ref={cardRef}
 			class="relative z-10 mt-10 flex w-full flex-col rounded-lg shadow-2xl md:ml-auto md:mt-0 md:w-1/2 lg:w-1/3"
 		>
 			<Card.Header>

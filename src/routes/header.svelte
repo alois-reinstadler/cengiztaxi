@@ -7,12 +7,10 @@
 <header class="fixed z-50 w-full border-b border-border/60 bg-background/60 backdrop-blur-sm">
 	<div class="container mx-auto flex items-center justify-between px-4 py-6">
 		<div class="flex items-center gap-4">
-			<a href="/">
-				<h1 class="text-2xl font-bold">
-					<span class="rounded-md bg-yellow-400 px-3 py-1 leading-none text-primary-foreground"
-						>Taxi</span
-					> Cengiz
-				</h1>
+			<a class="text-2xl font-bold" href="/">
+				<span class="rounded-md bg-yellow-400 px-3 py-1 leading-none text-primary-foreground"
+					>Taxi</span
+				> Cengiz
 			</a>
 		</div>
 

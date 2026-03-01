@@ -12,7 +12,9 @@
 		"format": "prettier --write .",
 		"lint": "prettier --check . && eslint .",
 		"deploy": "pnpm run build && wrangler pages deploy",
-		"cf-typegen": "wrangler types && mv worker-configuration.d.ts src/"
+		"cf-typegen": "wrangler types && mv worker-configuration.d.ts src/",
+		"ui:add": "pnpm dlx shadcn-svelte@next add",
+		"ui:update": "pnpm dlx shadcn-svelte@next update"
 	},
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20250109.0",

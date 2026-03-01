@@ -1,8 +1,8 @@
 <script lang="ts">
 	import '../app.css';
 
-	import Header from '$lib/components/header.svelte';
-	import Footer from '$lib/components/footer.svelte';
+	import Header from './header.svelte';
+	import Footer from './footer.svelte';
 
 	import { ModeWatcher } from 'mode-watcher';
 
@@ -11,6 +11,6 @@
 
 <ModeWatcher defaultMode="dark" />
 
-<Header />
+<!-- <Header /> -->
 {@render children()}
 <Footer />
